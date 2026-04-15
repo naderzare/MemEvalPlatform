@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+llm_config.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Runs (large output files)
+runs/*/
+
+# Benchmark data (downloaded separately)
+benchmarks/longmemeval/data/*.json

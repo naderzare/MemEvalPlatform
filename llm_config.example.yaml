@@ -1,0 +1,24 @@
+# MemEvalPlatform — LLM Configuration
+#
+# Copy this file to llm_config.yaml and fill in your credentials.
+# Each key is a name you reference from CLI:  --judge my_azure  or  --system-llm my_azure
+#
+# Values like "${ENV_VAR}" are resolved from environment variables at runtime.
+
+my_azure:
+  driver: azure
+  api_key: "${AZURE_OPENAI_API_KEY}"
+  endpoint: "${AZURE_OPENAI_ENDPOINT}"
+  deployment: "gpt-4.1-mini"
+  api_version: "2024-12-01-preview"
+
+my_openai:
+  driver: openai
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-4o"
+
+local_llm:
+  driver: openai_compatible
+  base_url: "http://localhost:8001/v1"
+  api_key: "not-needed"
+  model: "llama-3.1-70b-instruct"
